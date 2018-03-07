@@ -1,12 +1,9 @@
 Rules
-EDIT
- 
-COMMENTS
- 
-SHARE
+
+
 Gwent is a game where two armies lock in mortal struggle on the field of battle. The goal is to win two battles against the opponent. Wins are tallied in "half-crowns", shown to the right of each player's field strength. One half is acquired with each win, and winning both wins the entire match.
 
-Contents[show]
+
 Making a Deck
 A Gwent deck contains the following:
 
